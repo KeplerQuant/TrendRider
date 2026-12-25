@@ -5,7 +5,7 @@ description = "Hunter Studio strategy"
 readme = "README.md"
 requires-python = "==3.15.*"
 dependencies = [
-    "hunter-quant>=0.1.9",
+    "hunter-quant>=0.2.1",
 ]
 
 [tool.ruff]
