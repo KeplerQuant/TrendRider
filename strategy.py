@@ -4,6 +4,7 @@ import hunter
 
 
 class Strategy(hunter.Strategy):
+    name = "TrendRider"
     connector = hunter.Input.string("BINANCE:USDM")
     symbol = hunter.Input.string("BTC-USDT")
     timeframe = hunter.Input.string("15m")
